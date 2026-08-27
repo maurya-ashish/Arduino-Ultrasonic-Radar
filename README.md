@@ -171,8 +171,6 @@ A demonstration video is available in the `demo` folder.
 
 ## Author
 
-## Author
-
 **Ashish Kumar**
 
 Arduino and embedded systems project developed for learning and experimentation.
