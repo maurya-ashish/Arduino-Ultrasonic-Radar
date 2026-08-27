@@ -15,7 +15,7 @@ Processing receives this data and converts it into a real-time radar visualizati
 * 180° scanning
 * Real-time object distance measurement
 * HC-SR04 ultrasonic sensor
-* Servo-controlled scanning
+* Servo-controlled scanning 
 * Serial communication between Arduino and computer
 * Real-time radar visualization using Processing
 * Object detection displayed on the radar screen
