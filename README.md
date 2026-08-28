@@ -52,30 +52,6 @@ Processing receives this data and converts it into a real-time radar visualizati
 
 See the circuit diagram in the `circuit` folder.
 
-## Project Structure
-
-```text
-Arduino-Ultrasonic-Radar/
-│
-├── arduino/
-│   └── radar/
-│       └── radar.ino
-│
-├── processing/
-│   └── radar.pde
-│
-├── circuit/
-│   └── Wiring photo.png
-│
-├── images/
-│   ├── Prototype photo_1.jpg
-│   ├── Prototype photo_2.jpg
-│   └── Prototype photo_3.jpg
-│
-└── demo/
-    └── demo_video.mp4
-```
-
 ## How It Works
 
 1. The servo motor rotates the HC-SR04 ultrasonic sensor.
